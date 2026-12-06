@@ -8,7 +8,7 @@
     <string name="portal_service">PC COMMUNICATION SERVICE</string>
     <string name="portal_status">ONLINE</string>
     <string name="portal_kicker">SINCE 1998 · NOW CONNECTING</string>
-    <string name="portal_subtitle">기억의 통신망에 오신 것을 환영합니다</string>
+    <string name="portal_subtitle">첨단 정보 통신 서비스</string>
     <string name="portal_info_title">접속 정보</string>
     <string name="portal_host_label">HOST</string>
     <string name="portal_id_label">접속 ID</string>
