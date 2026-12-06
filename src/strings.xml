@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="site_title">응답하라 1998</string>
+    <string name="site_name">응답하라 1998</string>
+    <string name="site_tagline">REPLY 1998</string>
+    <string name="site_since">SINCE 1998</string>
+    <string name="site_address">www.shsright2027.com</string>
+    <string name="back_button">← 뒤로가기</string>
+    <string name="footer_prompt">정보찾기(FIND,FF) 직접이동(GO) 재접속(LOG) 접속종료(X,BYE) 기타(Z)</string>
+    <string name="footer_selection">&gt;선택</string>
+    <string name="menu_stories">1. 글</string>
+    <string name="menu_drawing">2. 그림</string>
+    <string name="menu_other">3. 기타</string>
+    <string name="category_ RS">1. 릭셩</string>
+    <string name="category_kanghun">2. 진셩</string>
+    <string name="category_other">3. 기타</string>
+    <string name="reading_mode">리딩모드로 읽기</string>
+    <string name="table_number">번호</string>
+    <string name="table_title">제목</string>
+</resources>

@@ -1,0 +1,235 @@
+:root {
+    color-scheme: dark;
+    --screen: #071d20;
+    --panel: #0c3032;
+    --panel-inset: #092629;
+    --text: #dce5d8;
+    --muted: #9cb8b2;
+    --link: #8edbe0;
+    --highlight: #f0d477;
+    --rule: #477f7b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    background: var(--screen);
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 18px;
+    background-color: var(--screen);
+    background-image: repeating-linear-gradient(
+        0deg,
+        rgba(210, 235, 220, 0.025) 0,
+        rgba(210, 235, 220, 0.025) 1px,
+        transparent 1px,
+        transparent 4px
+    );
+    color: var(--text);
+    font-family: Consolas, "D2Coding", "Courier New", monospace;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.main {
+    position: relative;
+    width: min(100%, 1080px);
+    min-height: calc(100vh - 36px);
+    margin: 0 auto;
+    padding: 32px clamp(16px, 4vw, 36px);
+    border: 3px double var(--highlight);
+    background-color: var(--panel);
+    box-shadow: 0 0 0 4px rgba(8, 24, 26, 0.8), inset 0 0 0 1px var(--rule);
+}
+
+.main > [data-string="site_name"] {
+    margin-bottom: 4px;
+    color: var(--highlight);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+[data-string="site_tagline"] {
+    color: var(--link);
+    font-size: 14px;
+}
+
+.title_right {
+    position: absolute;
+    top: 32px;
+    right: clamp(16px, 4vw, 36px);
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: right;
+}
+
+a {
+    color: var(--link);
+    text-decoration-color: var(--rule);
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--highlight);
+    text-decoration-color: currentColor;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 3px;
+}
+
+h1 {
+    margin: 22px 0;
+    color: var(--highlight);
+    font-size: 22px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+hr {
+    height: 1px;
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px dashed var(--rule);
+}
+
+button {
+    padding: 8px 12px;
+    border: 1px solid var(--link);
+    border-radius: 0;
+    background: var(--panel-inset);
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+}
+
+.back-button {
+    display: block;
+    margin-bottom: 12px;
+}
+
+button:hover {
+    border-color: var(--highlight);
+    color: var(--highlight);
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    gap: 8px;
+}
+
+.menu > div {
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid var(--rule);
+    background: var(--panel-inset);
+}
+
+.menu a {
+    display: block;
+    text-decoration: none;
+}
+
+.menu > div:hover {
+    border-color: var(--highlight);
+}
+
+.text {
+    width: min(100%, 820px);
+    margin: 16px auto;
+    padding: 18px 22px;
+    border-left: 2px solid var(--link);
+    background: var(--panel-inset);
+    font-size: 16px;
+    line-height: 1.95;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.text p {
+    margin: 0 0 0.85em;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 10px 8px;
+    border-bottom: 1px dotted var(--rule);
+}
+
+.flex-container > div[style] {
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+}
+
+body.reading {
+    background-color: #101c1b;
+    color: #eee5c6;
+    font-size: 19px;
+}
+
+body.reading .main {
+    border-color: #cbbd83;
+    background-color: #172321;
+}
+
+body.reading .text {
+    width: min(100%, 900px);
+    border-left-color: #cbbd83;
+    background: transparent;
+    font-size: 19px;
+    line-height: 2.05;
+}
+
+::selection {
+    background: var(--highlight);
+    color: var(--screen);
+}
+
+@media (max-width: 680px) {
+    body {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .main {
+        min-height: calc(100vh - 20px);
+        padding: 22px 16px;
+    }
+
+    .main > [data-string="site_name"] {
+        font-size: 23px;
+    }
+
+    .title_right {
+        position: static;
+        margin: 8px 0 12px;
+        text-align: left;
+    }
+
+    .text {
+        padding: 14px 12px;
+        font-size: 15px;
+    }
+
+    body.reading,
+    body.reading .text {
+        font-size: 17px;
+    }
+}
