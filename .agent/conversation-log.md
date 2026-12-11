@@ -59,3 +59,8 @@ Project-related conversation summaries. New entries are appended after substanti
 
 - The user asked for the area outside the monitor image to be white.
 - Set a white background on the landing page only; the display overlay and other pages remain navy.
+
+## 2026-12-11 — HOST Label
+
+- The user requested replacing the HOST field value with `2027셩뷘♡`.
+- Added a dedicated `portal_host_value` string and changed only the HOST row, preserving the website domain in other locations.
