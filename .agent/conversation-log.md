@@ -64,3 +64,8 @@ Project-related conversation summaries. New entries are appended after substanti
 
 - The user requested replacing the HOST field value with `2027셩뷘♡`.
 - Added a dedicated `portal_host_value` string and changed only the HOST row, preserving the website domain in other locations.
+
+## 2026-12-11 — Mobile Title Page Readability
+
+- The user asked to remove the title-page command prompt and make text larger on mobile.
+- Removed the command prompt from the title page only and increased mobile body/menu text and control sizes while retaining the scrollable monitor display. The login page prompt remains unchanged.

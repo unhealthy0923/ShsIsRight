@@ -481,47 +481,50 @@ body.reading .text {
     }
 
     body.landing-page .portal-shell {
-        padding: 4px 6px;
+        padding: 8px;
         border-width: 1px;
-        font-size: 9px;
-        line-height: 1.25;
+        font-size: 14px;
+        line-height: 1.35;
     }
 
     body.landing-page .portal-header {
-        padding: 4px 0 6px;
+        padding: 10px 0 14px;
     }
 
     body.landing-page .portal-header h1 {
-        font-size: 16px;
+        font-size: clamp(22px, 7vw, 30px);
     }
 
-    body.landing-page .portal-kicker,
+    body.landing-page .portal-kicker {
+        font-size: 11px;
+    }
+
     body.landing-page .portal-menu > p,
-    body.landing-page .portal-topbar,
+    body.landing-page .portal-info,
+    body.landing-page .portal-enter,
     body.landing-page .portal-footer {
-        font-size: 8px;
+        font-size: 14px;
     }
 
     body.landing-page .portal-grid {
-        gap: 4px;
-        padding: 4px 0;
+        gap: 14px;
+        padding: 12px 0;
     }
 
     body.landing-page .portal-grid h2 {
-        margin-bottom: 3px;
-        font-size: 9px;
+        margin-bottom: 8px;
+        font-size: 14px;
     }
 
     body.landing-page .portal-enter {
-        min-height: 24px;
-        grid-template-columns: 18px minmax(0, 1fr) 10px;
-        gap: 3px;
-        padding: 2px 4px;
+        min-height: 42px;
+        grid-template-columns: 24px minmax(0, 1fr) 14px;
+        gap: 8px;
+        padding: 7px 8px;
     }
 
-    body.landing-page .portal-prompt,
     body.landing-page .portal-footer {
-        padding-top: 3px;
+        padding-top: 8px;
     }
 
     .portal-footer {
