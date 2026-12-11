@@ -49,3 +49,8 @@ Project-related conversation summaries. New entries are appended after substanti
 
 - The user asked to expand the centered title page so it fills the screen.
 - Removed the landing page's centered max-width layout and body padding, set its shell to full viewport width and minimum height, and allowed the content area to use remaining vertical space. The login page and section pages retain their existing layouts.
+
+## 2026-12-11 — CRT Reference Update
+
+- The user replaced the earlier ASCII monitor direction with a white CRT monitor photo as the title-page frame reference.
+- Recreated its white bezel, side speaker grilles, and lower media/control deck in CSS, with the existing title-page content inside the central navy display. The source photo itself was not present as a project asset.

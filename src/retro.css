@@ -120,10 +120,86 @@ button {
 }
 
 body.portal-page.landing-page {
-    display: block;
+    display: grid;
+    place-items: stretch;
     min-height: 100vh;
     padding: 0;
     overflow-x: clip;
+}
+
+.crt-tv {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    padding: clamp(8px, 1.5vw, 20px);
+    border: 3px solid var(--rule);
+    background: #e7e7e7;
+}
+
+.crt-display {
+    display: grid;
+    flex: 1;
+    grid-template-columns: clamp(14px, 4vw, 54px) minmax(0, 1fr) clamp(14px, 4vw, 54px);
+    gap: clamp(5px, 1vw, 12px);
+    min-height: 0;
+    padding: clamp(6px, 1.2vw, 14px);
+    border: 2px solid var(--rule);
+    background: #f0f0f0;
+}
+
+.crt-speaker {
+    min-width: 0;
+    border: 1px solid var(--rule);
+    background-color: #dedede;
+    background-image: radial-gradient(#777777 0.55px, transparent 0.75px);
+    background-size: 3px 3px;
+}
+
+.crt-console {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    min-height: 84px;
+    padding: 12px clamp(8px, 8vw, 110px) 0;
+    border-top: 2px solid var(--rule);
+}
+
+.crt-drive-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(90px, 0.6fr);
+    gap: clamp(12px, 7vw, 90px);
+    align-items: center;
+}
+
+.crt-tape-slot,
+.crt-disc-slot {
+    display: block;
+    height: clamp(16px, 3vh, 26px);
+    border: 2px solid var(--rule);
+    background: #d8d8d8;
+}
+
+.crt-control-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(8px, 2vw, 22px);
+}
+
+.crt-control-port {
+    width: clamp(20px, 4vw, 42px);
+    height: 7px;
+    border: 1px solid var(--rule);
+    background: #d8d8d8;
+}
+
+.crt-control-button {
+    width: 11px;
+    aspect-ratio: 1;
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+    background: #d8d8d8;
 }
 
 .portal-shell {
@@ -137,11 +213,15 @@ body.portal-page.landing-page {
 body.landing-page .portal-shell {
     display: flex;
     flex-direction: column;
+    grid-column: 2;
+    grid-row: 1;
     width: 100%;
-    min-height: 100vh;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
     margin: 0;
-    padding: clamp(18px, 4vw, 48px);
-    border: 0;
+    padding: clamp(10px, 2vw, 28px);
+    border: 2px solid var(--rule);
 }
 
 .portal-topbar,
@@ -457,6 +537,35 @@ body.reading .text {
 
     .portal-grid {
         grid-template-columns: 1fr;
+    }
+
+    .crt-tv {
+        padding: 6px;
+        border-width: 2px;
+    }
+
+    .crt-display {
+        grid-template-columns: 12px minmax(0, 1fr) 12px;
+        gap: 5px;
+        padding: 5px;
+    }
+
+    .crt-console {
+        min-height: 72px;
+        padding: 8px 4px 0;
+    }
+
+    .crt-drive-row {
+        grid-template-columns: minmax(0, 1fr) minmax(54px, 0.55fr);
+        gap: 10px;
+    }
+
+    .crt-control-row {
+        gap: 7px;
+    }
+
+    .crt-control-port {
+        width: 16px;
     }
 
     .portal-footer {
