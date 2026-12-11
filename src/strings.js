@@ -38,8 +38,12 @@ if (pageContainer) {
     connectionHeading.dataset.string = "connection_info_title";
     connectionHeading.textContent = "접속 정보";
 
-    connectionUser.dataset.string = "connection_user";
-    connectionUser.textContent = "접속자 : 해숭이";
+    connectionUser.dataset.string = document.body.classList.contains("login-page")
+        ? "login_connection_user"
+        : "connection_user";
+    connectionUser.textContent = document.body.classList.contains("login-page")
+        ? "접속자 : GUEST"
+        : "접속자 : 해숭이";
 
     connectionInfo.append(connectionHeading, connectionUser);
     pageContainer.append(connectionInfo);
