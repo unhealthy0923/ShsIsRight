@@ -11,6 +11,7 @@
     <string name="portal_subtitle">첨단 정보 통신 서비스</string>
     <string name="portal_info_title">접속 정보</string>
     <string name="portal_host_label">HOST</string>
+    <string name="portal_host_value">2027셩뷘♡</string>
     <string name="portal_id_label">접속 ID</string>
     <string name="portal_guest">GUEST</string>
     <string name="portal_line_label">회선 상태</string>
