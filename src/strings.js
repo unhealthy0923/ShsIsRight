@@ -38,10 +38,10 @@ if (pageContainer) {
     connectionHeading.dataset.string = "connection_info_title";
     connectionHeading.textContent = "접속 정보";
 
-    connectionUser.dataset.string = document.body.classList.contains("login-page")
+    connectionUser.dataset.string = document.body.classList.contains("portal-page")
         ? "login_connection_user"
         : "connection_user";
-    connectionUser.textContent = document.body.classList.contains("login-page")
+    connectionUser.textContent = document.body.classList.contains("portal-page")
         ? "접속자 : GUEST"
         : "접속자 : 해숭이";
 
