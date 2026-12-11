@@ -68,29 +68,3 @@ Project-related conversation summaries. New entries are appended after substanti
 ## 2026-12-11 — Mobile Title Page Readability
 
 - The user asked to remove the title-page command prompt and make text larger on mobile.
-- Removed the command prompt from the title page only and increased mobile body/menu text and control sizes while retaining the scrollable monitor display. The login page prompt remains unchanged.
-
-## 2026-12-11 — Homepage Login Action
-
-- The user asked to replace the signup button on the title page with a login button and keep new work off `master`.
-- Changed the title-page action to link to `login/index.html`, updated its copy and strings, and updated the project/design notes. Work remains on `1998_login`; no master commit or push was made.
-
-## 2026-12-12 — Four-Column Post Lists
-
-- The user requested four post-list categories on the drawing, fanfiction, and other section pages: number, prefix, title, and sender.
-- Replaced the two-column placeholder headers with accessible four-column tables, added shared XML labels and responsive navy/white table styling. Existing section routes remain unchanged.
-
-## 2026-12-12 — Connection Footer and Menu Step
-
-- The user requested a bottom connection-info line (`접속자 : 해숭이`) on every page and an intermediate menu page after login.
-- Added the shared connection-info block through `src/strings.js`, created `menu/index.html`, and changed successful login to route there before `main.html`.
-
-## 2026-12-12 — Bulletin-Board Menu Design
-
-- The user supplied a NowNuri-style menu reference and asked for the intermediate menu screen to match its structure.
-- Recreated the compact status/header bar, numbered section links, HOT/INFO notices, framed main-menu link, and command footer using the existing navy/white theme. The menu links to the existing drawing, fanfiction, video, and main pages.
-
-## 2026-12-11 — Video Menu Label
-
-- The user asked to rename the main-menu item `3. 기타` to `3. 영상`.
-- Changed the shared menu string only; its existing `other/main.html` destination remains unchanged.
