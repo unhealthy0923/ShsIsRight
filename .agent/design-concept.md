@@ -15,7 +15,7 @@ The user's attached PC-communications screen is the source of truth for all futu
 
 ## Title Page
 
-The root `index.html` acts as a service title page before the main menu. Its hierarchy is service/status bar, centered `응답하라 1998` masthead, connection information, signup menu, command prompt, and footer. Keep this page unframed at the outer edge; internal separator lines remain white. The primary action is `응답하라 1998 가입신청`, opening the configured external form in a new tab. Do not restore an immediate redirect or a direct-connect button unless requested. Keep the attached image's navy-and-white treatment here as well as on inner pages.
+The root `index.html` acts as a service title page before the main menu. It fills the viewport rather than sitting in a centered max-width panel; short content stretches to the screen height and longer content can scroll vertically. Its hierarchy is service/status bar, centered `응답하라 1998` masthead, connection information, signup menu, command prompt, and footer. Keep this page unframed at the outer edge; internal separator lines remain white. The primary action is `응답하라 1998 가입신청`, opening the configured external form in a new tab. Do not restore an immediate redirect or a direct-connect button unless requested. Keep the attached image's navy-and-white treatment here as well as on inner pages.
 
 ## Shared Interaction and Content
 

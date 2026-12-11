@@ -44,3 +44,8 @@ Project-related conversation summaries. New entries are appended after substanti
 
 - The user asked to remove the outer box enclosing the title-page content.
 - Removed the outer shell border on the landing page only; preserved the shared shell and frame on the login screen and retained internal white separators.
+
+## 2026-12-11 — Full-Viewport Landing Page
+
+- The user asked to expand the centered title page so it fills the screen.
+- Removed the landing page's centered max-width layout and body padding, set its shell to full viewport width and minimum height, and allowed the content area to use remaining vertical space. The login page and section pages retain their existing layouts.
