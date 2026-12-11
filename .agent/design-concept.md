@@ -15,7 +15,7 @@ The user's attached PC-communications screen is the source of truth for all futu
 
 ## Title Page
 
-The root `index.html` acts as a service title page before the main menu and fills the viewport inside a white CRT casing. The casing follows the user's latest monitor photo: a large central screen, dotted speaker grilles at both sides, and a lower media/control deck. The central display contains the existing signup page in navy with white text and rules; keep the monitor responsive on mobile. Its hierarchy is service/status bar, centered `응답하라 1998` masthead, connection information, signup menu, command prompt, and footer. The primary action is `응답하라 1998 가입신청`, opening the configured external form in a new tab. Do not restore an immediate redirect or a direct-connect button unless requested.
+The root `index.html` acts as a service title page inside the monitor image at `images/1a315a6d498d2fac165af98d1408e08d.jpg`. The area outside the monitor image is white; the photo's blank display area is overlaid with the navy signup page. Keep the page usable on mobile with a scrollable display overlay. The image provides the white CRT bezel, speaker grilles, controls, and stand. Keep the existing navy-and-white interface treatment inside the screen. The primary action is `응답하라 1998 가입신청`, opening the configured external form in a new tab. Do not restore an immediate redirect or a direct-connect button unless requested.
 
 ## Shared Interaction and Content
 

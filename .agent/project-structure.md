@@ -25,6 +25,8 @@ LILLY/
     retro.css             Shared visual system
     strings.js            Loads XML strings and adds back buttons
     strings.xml           Shared Korean and English interface strings
+  images/
+    1a315a6d498d2fac165af98d1408e08d.jpg  Landing-page CRT monitor frame
   .agent/
     README.md
     project-structure.md

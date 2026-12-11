@@ -121,85 +121,24 @@ button {
 
 body.portal-page.landing-page {
     display: grid;
-    place-items: stretch;
+    place-items: center;
     min-height: 100vh;
     padding: 0;
+    background-color: #ffffff;
     overflow-x: clip;
 }
 
-.crt-tv {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    min-height: 100vh;
-    padding: clamp(8px, 1.5vw, 20px);
-    border: 3px solid var(--rule);
-    background: #e7e7e7;
-}
-
-.crt-display {
-    display: grid;
-    flex: 1;
-    grid-template-columns: clamp(14px, 4vw, 54px) minmax(0, 1fr) clamp(14px, 4vw, 54px);
-    gap: clamp(5px, 1vw, 12px);
-    min-height: 0;
-    padding: clamp(6px, 1.2vw, 14px);
-    border: 2px solid var(--rule);
-    background: #f0f0f0;
-}
-
-.crt-speaker {
-    min-width: 0;
-    border: 1px solid var(--rule);
-    background-color: #dedede;
-    background-image: radial-gradient(#777777 0.55px, transparent 0.75px);
-    background-size: 3px 3px;
-}
-
-.crt-console {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
-    min-height: 84px;
-    padding: 12px clamp(8px, 8vw, 110px) 0;
-    border-top: 2px solid var(--rule);
-}
-
-.crt-drive-row {
-    display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(90px, 0.6fr);
-    gap: clamp(12px, 7vw, 90px);
-    align-items: center;
-}
-
-.crt-tape-slot,
-.crt-disc-slot {
-    display: block;
-    height: clamp(16px, 3vh, 26px);
-    border: 2px solid var(--rule);
-    background: #d8d8d8;
-}
-
-.crt-control-row {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: clamp(8px, 2vw, 22px);
-}
-
-.crt-control-port {
-    width: clamp(20px, 4vw, 42px);
-    height: 7px;
-    border: 1px solid var(--rule);
-    background: #d8d8d8;
-}
-
-.crt-control-button {
-    width: 11px;
+.crt-monitor {
+    position: relative;
+    width: min(100vw, 100vh, 1190px);
     aspect-ratio: 1;
-    border: 1px solid var(--rule);
-    border-radius: 50%;
-    background: #d8d8d8;
+}
+
+.crt-monitor-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .portal-shell {
@@ -213,15 +152,17 @@ body.portal-page.landing-page {
 body.landing-page .portal-shell {
     display: flex;
     flex-direction: column;
-    grid-column: 2;
-    grid-row: 1;
-    width: 100%;
+    position: absolute;
+    top: 9.5%;
+    left: 7.5%;
+    width: 85%;
+    height: 65.5%;
     min-width: 0;
     min-height: 0;
-    height: 100%;
     margin: 0;
-    padding: clamp(10px, 2vw, 28px);
+    padding: clamp(8px, 1.5vw, 18px);
     border: 2px solid var(--rule);
+    overflow-y: auto;
 }
 
 .portal-topbar,
@@ -539,33 +480,48 @@ body.reading .text {
         grid-template-columns: 1fr;
     }
 
-    .crt-tv {
-        padding: 6px;
-        border-width: 2px;
+    body.landing-page .portal-shell {
+        padding: 4px 6px;
+        border-width: 1px;
+        font-size: 9px;
+        line-height: 1.25;
     }
 
-    .crt-display {
-        grid-template-columns: 12px minmax(0, 1fr) 12px;
-        gap: 5px;
-        padding: 5px;
+    body.landing-page .portal-header {
+        padding: 4px 0 6px;
     }
 
-    .crt-console {
-        min-height: 72px;
-        padding: 8px 4px 0;
+    body.landing-page .portal-header h1 {
+        font-size: 16px;
     }
 
-    .crt-drive-row {
-        grid-template-columns: minmax(0, 1fr) minmax(54px, 0.55fr);
-        gap: 10px;
+    body.landing-page .portal-kicker,
+    body.landing-page .portal-menu > p,
+    body.landing-page .portal-topbar,
+    body.landing-page .portal-footer {
+        font-size: 8px;
     }
 
-    .crt-control-row {
-        gap: 7px;
+    body.landing-page .portal-grid {
+        gap: 4px;
+        padding: 4px 0;
     }
 
-    .crt-control-port {
-        width: 16px;
+    body.landing-page .portal-grid h2 {
+        margin-bottom: 3px;
+        font-size: 9px;
+    }
+
+    body.landing-page .portal-enter {
+        min-height: 24px;
+        grid-template-columns: 18px minmax(0, 1fr) 10px;
+        gap: 3px;
+        padding: 2px 4px;
+    }
+
+    body.landing-page .portal-prompt,
+    body.landing-page .portal-footer {
+        padding-top: 3px;
     }
 
     .portal-footer {

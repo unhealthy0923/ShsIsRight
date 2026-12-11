@@ -53,4 +53,9 @@ Project-related conversation summaries. New entries are appended after substanti
 ## 2026-12-11 — CRT Reference Update
 
 - The user replaced the earlier ASCII monitor direction with a white CRT monitor photo as the title-page frame reference.
-- Recreated its white bezel, side speaker grilles, and lower media/control deck in CSS, with the existing title-page content inside the central navy display. The source photo itself was not present as a project asset.
+- After the user added the source photo to `images/`, replaced the CSS-drawn frame with the actual JPG and positioned the title-page content over its blank display area. Removed the duplicate CSS hardware treatment and documented the asset.
+
+## 2026-12-11 — White Monitor Backdrop
+
+- The user asked for the area outside the monitor image to be white.
+- Set a white background on the landing page only; the display overlay and other pages remain navy.
