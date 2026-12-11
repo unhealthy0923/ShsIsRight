@@ -9,7 +9,9 @@ LILLY/
   index.html              PC-communications-inspired title / signup page
   login/
     index.html            ID/password screen before the main menu
-    login.js              Client-side password check and main-menu redirect
+    login.js              Client-side password check and menu-page redirect
+  menu/
+    index.html            Numbered service menu after successful login
   main.html               Main menu: stories, drawing, and other
   main.css                Imports the shared retro theme
   drawing/
@@ -37,12 +39,14 @@ LILLY/
 
 ## Navigation and Runtime
 
-- `index.html` is the GitHub Pages entry point. Its signup link opens the external Google Form in a new tab.
-- `index.html` currently displays only the signup form link. `login/index.html` remains implemented but is intentionally not linked from the title page until requested.
-- `main.html` is the site's main menu; section links lead to `fanfiction/main.html`, `drawing/main.html`, and `other/main.html`.
+- `index.html` is the GitHub Pages entry point. Its primary action links to `login/index.html`.
+- The title page currently exposes login rather than the signup form. The previous Google Form URL is not shown on the title page.
+- `main.html` is the site's main menu; section links lead to `fanfiction/main.html`, `drawing/main.html`, and `other/main.html` (displayed as `3. 영상`).
+- The drawing, fanfiction, and other section lists share four columns: number, prefix, title, and sender.
 - Each section stylesheet imports `src/retro.css` using a relative path from its own directory.
 - Pages load `src/strings.js`. It reads `src/strings.xml`, replaces elements marked with `data-string`, and prepends a browser-back button to `.main` pages. If browser history has no previous page, the button returns to the root `main.html`.
-- `login/login.js` ignores the entered ID and checks the password in the browser. This static client-side gate is not security: the password is visible in the shipped JavaScript and `main.html` remains directly accessible. Use server-side authentication before protecting private content.
+- After a successful login, `login/login.js` routes to `menu/index.html`, which shows the numbered 글/그림/영상 menu plus a main-menu link. The ID is ignored; the password check is client-side and is not security. `main.html` remains directly accessible.
+- `src/strings.js` appends the shared `접속 정보 / 접속자 : 해숭이` line to each HTML page that loads it.
 - Serve the site over HTTP so the browser can fetch the XML resource. For example, from the parent directory run `python -m http.server 8000 --directory LILLY`, then open `http://localhost:8000/`.
 - `drawing.html` was removed because it had no project references; the active drawing route is `drawing/main.html`.
 

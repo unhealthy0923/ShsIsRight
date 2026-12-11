@@ -100,7 +100,9 @@ hr {
 }
 
 button {
-    padding: 8px 12px;
+    width: fit-content;
+    max-width: 100%;
+    padding: 6px 10px;
     border: 1px solid var(--link);
     border-radius: 0;
     background: var(--panel-inset);
@@ -112,6 +114,23 @@ button {
 .back-button {
     display: block;
     margin-bottom: 12px;
+}
+
+.connection-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 14px;
+    margin-top: 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--rule);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.connection-info-heading {
+    font-weight: 700;
 }
 
 .portal-page {
@@ -265,12 +284,10 @@ body.landing-page .portal-grid {
 }
 
 .portal-enter {
-    display: grid;
-    grid-template-columns: 44px minmax(0, 1fr) 18px;
-    align-items: center;
-    gap: 12px;
-    min-height: 58px;
-    padding: 10px 14px;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 7px 10px;
     border: 1px solid var(--link);
     background: var(--panel-inset);
     text-decoration: none;
@@ -337,8 +354,8 @@ body.landing-page .portal-grid {
 }
 
 .login-submit {
-    width: 100%;
-    text-align: left;
+    width: fit-content;
+    min-width: 160px;
 }
 
 .login-back {
@@ -381,8 +398,8 @@ button:hover {
 
 .menu > div {
     min-width: 0;
-    padding: 10px 12px;
-    border: 1px solid var(--rule);
+    width: fit-content;
+    padding: 6px 8px;
     background: var(--panel-inset);
 }
 
@@ -424,6 +441,147 @@ button:hover {
 .flex-container > div[style] {
     margin-right: 0 !important;
     margin-left: 0 !important;
+}
+
+.bbs-menu-shell {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.bbs-menu-topbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 18px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+}
+
+.bbs-menu-topbar a:first-child {
+    font-weight: 700;
+}
+
+.bbs-menu-heading {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.bbs-service-menu {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px 20px;
+    padding: 8px 12px;
+}
+
+.bbs-service-menu a {
+    display: flex;
+    gap: 8px;
+    padding: 4px;
+    text-decoration: none;
+}
+
+.bbs-service-menu a:hover {
+    outline: 1px solid var(--rule);
+}
+
+.bbs-notices {
+    display: grid;
+    gap: 16px;
+    margin: 8px 0;
+}
+
+.bbs-notice {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+}
+
+.bbs-notice-tag {
+    padding: 2px 6px;
+    border: 1px solid var(--rule);
+    white-space: nowrap;
+}
+
+.bbs-notice h2,
+.bbs-notice p {
+    margin: 0;
+}
+
+.bbs-notice h2 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.bbs-notice p {
+    margin-top: 4px;
+    font-size: 14px;
+}
+
+.bbs-feature {
+    width: fit-content;
+    max-width: 100%;
+    margin-top: 0;
+    padding: 7px 10px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.bbs-command-footer {
+    margin-top: auto;
+}
+
+.bbs-command-footer hr {
+    margin: 8px 0;
+}
+
+.bbs-command-footer p {
+    margin: 0;
+    line-height: 1.35;
+}
+
+.post-list {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.post-list th,
+.post-list td {
+    padding: 10px 8px;
+    border-bottom: 1px dotted var(--rule);
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.post-list th {
+    border-top: 1px solid var(--rule);
+    border-bottom-style: solid;
+    font-weight: normal;
+}
+
+.post-list th:first-child {
+    width: 64px;
+    text-align: center;
+}
+
+.post-list th:nth-child(2) {
+    width: 18%;
+}
+
+.post-list th:last-child {
+    width: 20%;
+}
+
+.sent-post-list th:nth-child(2) {
+    width: auto;
+}
+
+.sent-post-list th:last-child {
+    width: 20%;
 }
 
 body.reading {
@@ -474,6 +632,43 @@ body.reading .text {
     .text {
         padding: 14px 12px;
         font-size: 15px;
+    }
+
+    .post-list th,
+    .post-list td {
+        padding: 8px 4px;
+        font-size: 14px;
+    }
+
+    .post-list th:first-child {
+        width: 42px;
+    }
+
+    .post-list th:nth-child(2) {
+        width: 18%;
+    }
+
+    .post-list th:last-child {
+        width: 20%;
+    }
+
+    .bbs-service-menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 4px 0;
+    }
+
+    .bbs-notice {
+        grid-template-columns: 68px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .bbs-notice h2 {
+        font-size: 14px;
+    }
+
+    .bbs-notice p {
+        font-size: 13px;
     }
 
     .portal-grid {
@@ -534,5 +729,35 @@ body.reading .text {
     body.reading,
     body.reading .text {
         font-size: 17px;
+    }
+}
+
+.bbs-menu-profile {
+    display: grid;
+    gap: 2px;
+    padding: 4px 12px 8px;
+}
+
+.bbs-menu-profile p {
+    margin: 0;
+}
+
+.bbs-feature-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.bbs-feature-list .bbs-feature {
+    width: fit-content;
+    margin-top: 0;
+}
+
+@media (max-width: 680px) {
+    .bbs-feature-list {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
     }
 }
