@@ -4,7 +4,7 @@ const main = document.querySelector(".main");
 
 if (main) {
     const backButton = document.createElement("button");
-    const homeUrl = new URL("../main.html", scriptUrl);
+    const homeUrl = new URL("../Inbox/main.html", scriptUrl);
 
     backButton.type = "button";
     backButton.className = "back-button";
@@ -20,6 +20,29 @@ if (main) {
     });
 
     main.prepend(backButton);
+}
+
+const pageContainer = main || document.querySelector(".portal-shell");
+
+if (pageContainer) {
+    const connectionInfo = document.createElement("div");
+    const connectionHeading = document.createElement("span");
+    const connectionUser = document.createElement("span");
+
+    connectionInfo.className = "connection-info";
+    connectionInfo.setAttribute("role", "group");
+    connectionInfo.setAttribute("aria-labelledby", "connection-info-heading");
+
+    connectionHeading.id = "connection-info-heading";
+    connectionHeading.className = "connection-info-heading";
+    connectionHeading.dataset.string = "connection_info_title";
+    connectionHeading.textContent = "접속 정보";
+
+    connectionUser.dataset.string = "connection_user";
+    connectionUser.textContent = "접속자 : 해숭이";
+
+    connectionInfo.append(connectionHeading, connectionUser);
+    pageContainer.append(connectionInfo);
 }
 
 fetch(resourceUrl)
