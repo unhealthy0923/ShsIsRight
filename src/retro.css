@@ -355,7 +355,7 @@ body.landing-page .portal-grid {
 
 .login-submit {
     width: fit-content;
-    min-width: 160px;
+    min-width: 0;
 }
 
 .login-back {
