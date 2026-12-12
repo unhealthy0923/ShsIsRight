@@ -1,10 +1,10 @@
 const scriptUrl = new URL(document.currentScript.src);
 const resourceUrl = new URL("strings.xml", scriptUrl);
+const siteFolder = window.location.pathname.split("/").includes("2027") ? "2027" : "1979";
 const main = document.querySelector(".main");
 
 if (main) {
     const backButton = document.createElement("button");
-    const siteFolder = window.location.pathname.split("/").includes("2027") ? "2027" : "1979";
     const homeUrl = new URL(`../${siteFolder}/inbox/main.html`, scriptUrl);
 
     backButton.type = "button";
@@ -39,12 +39,18 @@ if (pageContainer) {
     connectionHeading.dataset.string = "connection_info_title";
     connectionHeading.textContent = "접속 정보";
 
-    connectionUser.dataset.string = document.body.classList.contains("portal-page")
+    const isPortalPage = document.body.classList.contains("portal-page");
+    const is2027Page = siteFolder === "2027" && !isPortalPage;
+    connectionUser.dataset.string = isPortalPage
         ? "login_connection_user"
-        : "connection_user";
-    connectionUser.textContent = document.body.classList.contains("portal-page")
+        : is2027Page
+            ? "connection_user_2027"
+            : "connection_user";
+    connectionUser.textContent = isPortalPage
         ? "접속자 : GUEST"
-        : "접속자 : 해숭이";
+        : is2027Page
+            ? "접속자 : 2027셩뷘♡"
+            : "접속자 : 해숭이";
 
     connectionInfo.append(connectionHeading, connectionUser);
     pageContainer.append(connectionInfo);

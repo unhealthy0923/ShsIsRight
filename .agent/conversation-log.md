@@ -80,3 +80,8 @@ Project-related conversation summaries. New entries are appended after substanti
 - Duplicated the `1979/` inbox, menu, and sent-page structure under `2027/`.
 - Routed the `2027` login password to the new menu and made the shared back button return to the matching inbox.
 - Documented the parallel page trees and validated local page and stylesheet references.
+
+## 2026-12-12 — Set 2027 Visitor Name
+
+- Changed the shared connection-info line on pages under `2027/` to show `접속자 : 2027혜성부인♡`.
+- Kept the `1979/` visitor and login guest labels unchanged.
