@@ -68,3 +68,15 @@ Project-related conversation summaries. New entries are appended after substanti
 ## 2026-12-11 — Mobile Title Page Readability
 
 - The user asked to remove the title-page command prompt and make text larger on mobile.
+
+## 2026-12-12 — Group Mail Pages Under 1979
+
+- Moved the `inbox`, `sent`, and `menu` folders into `1979/`.
+- Updated page, stylesheet, script, and navigation paths for the new locations; documented the revised structure.
+- Verified the moved routes and shared asset paths, and ran `git diff --check`.
+
+## 2026-12-12 — Add 2027 Page Tree
+
+- Duplicated the `1979/` inbox, menu, and sent-page structure under `2027/`.
+- Routed the `2027` login password to the new menu and made the shared back button return to the matching inbox.
+- Documented the parallel page trees and validated local page and stylesheet references.

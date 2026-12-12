@@ -7,7 +7,10 @@ loginForm.addEventListener("submit", (event) => {
     const loginError = document.querySelector("#login-error");
 
     if (formData.get("password") === "19791127") {
-        window.location.assign("../menu/index.html");
+        window.location.assign("../1979/menu/index.html");
+        return;
+    } else if (formData.get("password") === "2027") {
+        window.location.assign("../2027/menu/index.html");
         return;
     }
 

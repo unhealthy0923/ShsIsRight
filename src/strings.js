@@ -4,7 +4,8 @@ const main = document.querySelector(".main");
 
 if (main) {
     const backButton = document.createElement("button");
-    const homeUrl = new URL("../Inbox/main.html", scriptUrl);
+    const siteFolder = window.location.pathname.split("/").includes("2027") ? "2027" : "1979";
+    const homeUrl = new URL(`../${siteFolder}/inbox/main.html`, scriptUrl);
 
     backButton.type = "button";
     backButton.className = "back-button";
